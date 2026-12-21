@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- Groovy Gradle quick start and a Spring Boot starter compatibility table in the README
 - Separate `log4error-log4j2` module with a bounded per-thread buffering appender, delegate forwarding, and request-buffer cleanup API
 - Class-specific request logger views via `RequestLogger.get(Class)`, sharing the request buffer
 - Buffered events retain their originating SLF4J logger name when flushed
