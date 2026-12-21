@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - Groovy Gradle quick start and a Spring Boot starter compatibility table in the README
+- Separate `log4error-log4j2` module with a bounded per-thread buffering appender, delegate forwarding, and request-buffer cleanup API
+- Class-specific request logger views via `RequestLogger.get(Class)`, sharing the request buffer
+- Buffered events retain their originating SLF4J logger name when flushed
 - Documentation website at https://parvez3019.github.io/log4error/ (MkDocs Material, deployed by `.github/workflows/docs.yml`), with per-page meta descriptions, a sitemap and social preview tags
 - Docs: [When to use it & comparison](docs/comparison.md), [Performance](docs/performance.md)
 - Logo (`docs/assets/logo.svg`), with colors that stay readable in light and dark themes
